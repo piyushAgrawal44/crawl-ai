@@ -1,0 +1,23 @@
+{
+  "name": "linkedin-job-scraper",
+  "version": "1.0.0",
+  "description": "LinkedIn Job Post Scraper with AI filtering",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "playwright": "^1.44.0",
+    "node-cron": "^3.0.3",
+    "dotenv": "^16.4.5",
+    "@google/generative-ai": "^0.7.1",
+    "openai": "^4.47.1",
+    "better-sqlite3": "^9.6.0",
+    "winston": "^3.13.0",
+    "axios": "^1.7.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.3"
+  }
+}
